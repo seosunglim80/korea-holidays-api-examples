@@ -31,6 +31,10 @@ curl "https://korea-data-toolkit1.p.rapidapi.com/v1/business-days/add?date=2027-
 }
 ```
 
+## Read more
+
+- [How to calculate Korean business days (and why substitute holidays break your code)](https://dev.to/seosunglim80/how-to-calculate-korean-business-days-and-why-substitute-holidays-break-your-code-1acg) on DEV Community
+
 ## Getting started
 
 1. Open the [Korea Data Toolkit API on RapidAPI](https://rapidapi.com/seosunglim80/api/korea-data-toolkit1) and subscribe to the free **BASIC** plan (500 requests/month, no card needed).
