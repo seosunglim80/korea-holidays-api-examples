@@ -1,0 +1,11 @@
+{
+  "name": "korea-data-toolkit-examples",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "business-days": "node business-days.mjs",
+    "holidays": "node holidays.mjs",
+    "hangul": "node hangul.mjs"
+  }
+}
